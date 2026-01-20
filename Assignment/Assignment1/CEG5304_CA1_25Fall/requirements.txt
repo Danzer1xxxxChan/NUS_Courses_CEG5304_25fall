@@ -1,0 +1,8 @@
+torch==2.2.0
+torchtext==0.17
+portalocker==2.8.2
+pandas
+matplotlib
+fastparquet
+pyarrow
+scikit-learn
